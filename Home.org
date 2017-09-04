@@ -1,0 +1,17 @@
+* Introduction
+Welcome to the AvrAsmTimer wiki! AvrAsmTimer is a time switch project. It has following features:
+1. User settable time. User uses a knob to set the time.
+2. Display in the form of LEDs showing number in binary format.
+3. Timer counts minutes and stops when preset time lapses.
+* Hardware
+1. AVR micro-controller ATmega 8535
+2. Internal clock used (1MHz)
+3. Power supply from mains 230V ac supply, 230V/9V,300mA transformer.
+4. Relay 250V/5A cube type.
+5. Circuit diagram is [[https://github.com/kbprasad/AvrAsmTimer/blob/master/asmtimerfig.png][here.]]
+* Software
+1. Programming language: AVR assembly.
+2. Assembler used is: AVRA (Free avr assembler relesed under GNU GPL).
+3. Source code released under GPL V.3.0
+
+
